@@ -1,0 +1,21 @@
+@import "./tailwind.css";
+@import "./theme.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* LoginUI styles */
+.login-bg {
+  background: radial-gradient(circle at top right, #7c3aed 0%, #4f46e5 40%, #1e1b4b 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-radius: 2rem;
+}
